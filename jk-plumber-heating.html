@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JK Plumber & Heating | Trusted Plumber in Ashtead, Surrey</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0D1B2A;
+    --steel: #1B2F45;
+    --blue: #1A6B9A;
+    --bright: #2196C9;
+    --amber: #F59E0B;
+    --light: #E8F1F8;
+    --white: #FFFFFF;
+    --grey: #8A9BAD;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--navy);
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: var(--navy);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    border-bottom: 2px solid var(--blue);
+  }
+
+  .nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    color: var(--white);
+    letter-spacing: 0.08em;
+  }
+
+  .nav-logo span { color: var(--amber); }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    transition: color 0.2s;
+  }
+
+  nav a:hover { color: var(--white); }
+
+  .nav-emergency {
+    background: var(--amber) !important;
+    color: var(--navy) !important;
+    font-weight: 500 !important;
+    padding: 0.5rem 1.2rem;
+    border-radius: 2px;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    padding-top: 70px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 55%;
+    height: 100%;
+    background: var(--steel);
+    clip-path: polygon(10% 0, 100% 0, 100% 100%, 0% 100%);
+  }
+
+  .hero-bg-text {
+    position: absolute;
+    right: -20px;
+    bottom: -40px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(8rem, 18vw, 16rem);
+    color: rgba(255,255,255,0.03);
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 4rem 3rem 4rem 5rem;
+    max-width: 700px;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(245,158,11,0.15);
+    border: 1px solid rgba(245,158,11,0.3);
+    color: var(--amber);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 2px;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    color: var(--white);
+    line-height: 0.95;
+    letter-spacing: 0.02em;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-title .accent { color: var(--bright); }
+
+  .hero-sub {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.55);
+    font-weight: 300;
+    line-height: 1.75;
+    max-width: 460px;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+  }
+
+  .btn-amber {
+    background: var(--amber);
+    color: var(--navy);
+    padding: 0.9rem 2rem;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: background 0.2s, transform 0.15s;
+  }
+
+  .btn-amber:hover { background: #FBB130; transform: translateY(-1px); }
+
+  .btn-ghost {
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--white);
+    padding: 0.9rem 2rem;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .btn-ghost:hover {
+    border-color: var(--bright);
+    background: rgba(33,150,201,0.1);
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .stat { text-align: left; }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.2rem;
+    color: var(--bright);
+    line-height: 1;
+    letter-spacing: 0.05em;
+  }
+  .stat-label {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.4);
+    font-weight: 300;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 0.2rem;
+  }
+
+  /* EMERGENCY BANNER */
+  .emergency {
+    background: var(--amber);
+    padding: 1rem 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .emergency-text {
+    font-weight: 600;
+    color: var(--navy);
+    font-size: 0.9rem;
+    letter-spacing: 0.03em;
+  }
+
+  .emergency-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    color: var(--navy);
+    letter-spacing: 0.1em;
+    text-decoration: none;
+  }
+
+  /* SERVICES */
+  .services {
+    padding: 7rem 5rem;
+    background: var(--white);
+  }
+
+  .section-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--bright);
+    margin-bottom: 0.6rem;
+  }
+
+  .section-heading {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    color: var(--navy);
+    letter-spacing: 0.03em;
+    margin-bottom: 1rem;
+    line-height: 1.05;
+  }
+
+  .section-sub {
+    font-size: 0.95rem;
+    color: var(--grey);
+    font-weight: 300;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 3.5rem;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    border: 1px solid rgba(13,27,42,0.1);
+    padding: 2.2rem;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--bright);
+    transform: scaleX(0);
+    transition: transform 0.25s;
+    transform-origin: left;
+  }
+
+  .service-card:hover {
+    border-color: rgba(33,150,201,0.3);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(13,27,42,0.1);
+  }
+
+  .service-card:hover::before { transform: scaleX(1); }
+
+  .service-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: rgba(13,27,42,0.06);
+    line-height: 1;
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    letter-spacing: 0.05em;
+  }
+
+  .service-icon {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .service-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    color: var(--navy);
+    letter-spacing: 0.05em;
+    margin-bottom: 0.6rem;
+  }
+
+  .service-desc {
+    font-size: 0.88rem;
+    color: var(--grey);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* WHY US */
+  .why {
+    background: var(--navy);
+    padding: 7rem 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .why .section-heading { color: var(--white); }
+  .why .section-sub { color: rgba(255,255,255,0.4); }
+
+  .why-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+
+  .why-item {
+    display: flex;
+    gap: 1.2rem;
+    align-items: flex-start;
+  }
+
+  .why-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: rgba(33,150,201,0.15);
+    border: 1px solid rgba(33,150,201,0.25);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .why-title {
+    font-weight: 500;
+    color: var(--white);
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .why-text {
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.4);
+    font-weight: 300;
+    line-height: 1.65;
+  }
+
+  .why-visual {
+    background: var(--steel);
+    border-radius: 4px;
+    padding: 3rem;
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .rating-display {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+
+  .rating-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 5rem;
+    color: var(--white);
+    letter-spacing: 0.05em;
+    line-height: 1;
+  }
+
+  .rating-stars {
+    font-size: 1.4rem;
+    color: var(--amber);
+    letter-spacing: 0.1em;
+    display: block;
+    margin: 0.3rem 0;
+  }
+
+  .rating-count {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.35);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .divider { height: 1px; background: rgba(255,255,255,0.08); margin: 2rem 0; }
+
+  .cert-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .cert-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.6);
+  }
+
+  .cert-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--amber);
+    flex-shrink: 0;
+  }
+
+  /* REVIEWS */
+  .reviews {
+    padding: 7rem 5rem;
+    background: var(--light);
+  }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .review-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 2px;
+    border: 1px solid rgba(13,27,42,0.06);
+    position: relative;
+  }
+
+  .review-quote {
+    font-size: 3rem;
+    color: var(--bright);
+    opacity: 0.2;
+    font-family: Georgia, serif;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .review-stars {
+    color: var(--amber);
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.8rem;
+  }
+
+  .review-text {
+    font-size: 0.9rem;
+    color: #4A5568;
+    line-height: 1.75;
+    font-weight: 300;
+    font-style: italic;
+    margin-bottom: 1.2rem;
+  }
+
+  .review-author {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--navy);
+  }
+
+  /* AREA */
+  .area {
+    padding: 5rem;
+    background: var(--white);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .area-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+  }
+
+  .area-tag {
+    background: var(--light);
+    border: 1px solid rgba(13,27,42,0.1);
+    padding: 0.45rem 1rem;
+    font-size: 0.82rem;
+    color: var(--navy);
+    border-radius: 2px;
+    font-weight: 400;
+  }
+
+  .area-visual {
+    background: var(--navy);
+    border-radius: 4px;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .area-visual-text {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.25);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .area-icon { font-size: 4rem; opacity: 0.4; }
+
+  /* CONTACT */
+  .contact {
+    background: var(--steel);
+    padding: 7rem 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .contact .section-heading { color: var(--white); }
+  .contact .section-sub { color: rgba(255,255,255,0.45); }
+
+  .contact-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .contact-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .contact-icon-box {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: rgba(33,150,201,0.15);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .c-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bright);
+    margin-bottom: 0.2rem;
+  }
+
+  .c-value {
+    font-size: 1rem;
+    color: var(--white);
+    font-weight: 300;
+  }
+
+  .c-value a { color: var(--white); text-decoration: none; }
+
+  .contact-form {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 2.5rem;
+    border-radius: 2px;
+  }
+
+  .form-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    color: var(--white);
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group { margin-bottom: 1.1rem; }
+
+  .form-group label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+    margin-bottom: 0.35rem;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 0.7rem 0.9rem;
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    border-radius: 2px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-group select option { background: var(--steel); color: var(--white); }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder { color: rgba(255,255,255,0.2); }
+
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus { border-color: var(--bright); }
+
+  .form-group textarea { height: 90px; resize: vertical; }
+
+  .btn-submit {
+    width: 100%;
+    background: var(--amber);
+    color: var(--navy);
+    border: none;
+    padding: 0.9rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: background 0.2s, transform 0.15s;
+  }
+
+  .btn-submit:hover { background: #FBB130; transform: translateY(-1px); }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy);
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding: 2rem 5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    color: var(--white);
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+  }
+
+  .footer-logo span { color: var(--amber); }
+
+  .footer-copy {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.2);
+  }
+
+  /* ANIMATIONS */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(28px);
+    animation: fadeUp 0.65s ease forwards;
+  }
+
+  @keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .d1 { animation-delay: 0.1s; }
+  .d2 { animation-delay: 0.25s; }
+  .d3 { animation-delay: 0.4s; }
+  .d4 { animation-delay: 0.55s; }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    nav ul { display: none; }
+    .hero { padding-top: 65px; }
+    .hero::before { display: none; }
+    .hero-content { padding: 3rem 1.5rem; }
+    .services { padding: 4rem 1.5rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .why { grid-template-columns: 1fr; padding: 4rem 1.5rem; gap: 3rem; }
+    .reviews { padding: 4rem 1.5rem; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .area { grid-template-columns: 1fr; padding: 4rem 1.5rem; gap: 2rem; }
+    .contact { grid-template-columns: 1fr; padding: 4rem 1.5rem; gap: 3rem; }
+    footer { padding: 2rem 1.5rem; flex-direction: column; text-align: center; }
+    .emergency { padding: 1rem 1.5rem; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">JK <span>Plumber & Heating</span></div>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#area">Coverage</a></li>
+    <li><a href="tel:07894862619" class="nav-emergency">☎ 07894 862619</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-text">JK</div>
+  <div class="hero-content">
+    <div class="hero-tag fade-up">⭐ 5 Stars · 27 Reviews · Ashtead, Surrey</div>
+    <h1 class="hero-title fade-up d1">
+      Ashtead's<br><span class="accent">Trusted</span><br>Plumber
+    </h1>
+    <p class="hero-sub fade-up d2">
+      Fast, reliable plumbing and heating services across Ashtead and Surrey. Emergency call-outs, boiler repairs, full installations — all handled by Javid with care and complete honesty.
+    </p>
+    <div class="hero-buttons fade-up d3">
+      <a href="tel:07894862619" class="btn-amber">📞 Call Now</a>
+      <a href="#contact" class="btn-ghost">Get a Free Quote</a>
+    </div>
+    <div class="hero-stats fade-up d4">
+      <div class="stat">
+        <div class="stat-num">5★</div>
+        <div class="stat-label">Google Rating</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">27</div>
+        <div class="stat-label">Reviews</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">24/6</div>
+        <div class="stat-label">Emergency Cover</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EMERGENCY BANNER -->
+<div class="emergency">
+  <span class="emergency-text">🚨 Plumbing emergency? Call Javid now —</span>
+  <a href="tel:07894862619" class="emergency-number">07894 862619</a>
+  <span class="emergency-text">— available 24/6 for urgent call-outs</span>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <p class="section-eyebrow">What We Do</p>
+  <h2 class="section-heading">Expert Plumbing &<br>Heating Services</h2>
+  <p class="section-sub">From a dripping tap to a full boiler replacement, no job is too small or too complex. Every job completed to the highest standard.</p>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <span class="service-num">01</span>
+      <span class="service-icon">🔧</span>
+      <h3 class="service-title">General Plumbing</h3>
+      <p class="service-desc">Leaking taps, burst pipes, blocked drains, toilet repairs, and all general plumbing work handled quickly and cleanly.</p>
+    </div>
+    <div class="service-card">
+      <span class="service-num">02</span>
+      <span class="service-icon">🔥</span>
+      <h3 class="service-title">Boiler Repair & Service</h3>
+      <p class="service-desc">Boiler breakdowns, annual servicing, pressure issues, and fault diagnosis. Gas Safe registered and fully insured.</p>
+    </div>
+    <div class="service-card">
+      <span class="service-num">03</span>
+      <span class="service-icon">🏠</span>
+      <h3 class="service-title">Central Heating</h3>
+      <p class="service-desc">Radiator installation, power flushing, thermostat replacement, and full central heating system installations.</p>
+    </div>
+    <div class="service-card">
+      <span class="service-num">04</span>
+      <span class="service-icon">🚿</span>
+      <h3 class="service-title">Bathroom Plumbing</h3>
+      <p class="service-desc">New bathroom installations, shower fitting, bath plumbing, and all associated pipework carried out to a high standard.</p>
+    </div>
+    <div class="service-card">
+      <span class="service-num">05</span>
+      <span class="service-icon">⚡</span>
+      <h3 class="service-title">Emergency Call-Outs</h3>
+      <p class="service-desc">Plumbing emergencies don't keep office hours. Available 24/6 for urgent call-outs across Ashtead and Surrey.</p>
+    </div>
+    <div class="service-card">
+      <span class="service-num">06</span>
+      <span class="service-icon">📋</span>
+      <h3 class="service-title">Free Diagnostics</h3>
+      <p class="service-desc">No charge for coming out to diagnose the problem. Honest advice, fair pricing, and no hidden costs — ever.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="about">
+  <div>
+    <p class="section-eyebrow">Why Choose JK</p>
+    <h2 class="section-heading">Honest. Reliable.<br>Local.</h2>
+    <p class="section-sub">Customers keep coming back — and keep recommending us — because we do things the right way.</p>
+    <div class="why-list">
+      <div class="why-item">
+        <div class="why-icon">✓</div>
+        <div>
+          <p class="why-title">No call-out charge for diagnostics</p>
+          <p class="why-text">We come out, assess the problem, and give you an honest quote. No fee just for showing up.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">✓</div>
+        <div>
+          <p class="why-title">Always on time</p>
+          <p class="why-text">We respect your time. If we say we'll be there at 9am, we'll be there at 9am.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">✓</div>
+        <div>
+          <p class="why-title">Transparent pricing</p>
+          <p class="why-text">You'll know the full cost before any work begins. No surprises on the invoice.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">✓</div>
+        <div>
+          <p class="why-title">Gas Safe registered</p>
+          <p class="why-text">All gas work carried out by a registered engineer. Your safety is non-negotiable.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="why-visual">
+    <div class="rating-display">
+      <div class="rating-num">5.0</div>
+      <span class="rating-stars">★★★★★</span>
+      <div class="rating-count">27 Google Reviews</div>
+    </div>
+    <div class="divider"></div>
+    <div class="cert-list">
+      <div class="cert-item"><span class="cert-dot"></span>Gas Safe Registered</div>
+      <div class="cert-item"><span class="cert-dot"></span>Fully Insured</div>
+      <div class="cert-item"><span class="cert-dot"></span>DBS Checked</div>
+      <div class="cert-item"><span class="cert-dot"></span>Serving Ashtead & Surrey</div>
+      <div class="cert-item"><span class="cert-dot"></span>24/6 Emergency Cover</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <p class="section-eyebrow">Customer Reviews</p>
+  <h2 class="section-heading">What Our Customers Say</h2>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-quote">"</div>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Javid was brilliant — arrived exactly when he said, diagnosed the problem quickly, and fixed it for a very fair price. Will absolutely use again.</p>
+      <p class="review-author">— Mark T., Ashtead</p>
+    </div>
+    <div class="review-card">
+      <div class="review-quote">"</div>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Called at short notice with a boiler issue in winter. Javid came out the same day, sorted everything out and didn't charge the earth. Highly recommend.</p>
+      <p class="review-author">— Sarah L., Leatherhead</p>
+    </div>
+    <div class="review-card">
+      <div class="review-quote">"</div>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Really honest and reliable. He told me exactly what needed doing and what didn't — refreshing to find a tradesperson you can actually trust.</p>
+      <p class="review-author">— David R., Epsom</p>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section class="area" id="area">
+  <div>
+    <p class="section-eyebrow">Coverage</p>
+    <h2 class="section-heading">Based in Ashtead,<br>Serving All of Surrey</h2>
+    <p class="section-sub">We cover Ashtead and the surrounding towns and villages. Not sure if we cover your area? Just give us a call.</p>
+    <div class="area-tags">
+      <span class="area-tag">Ashtead</span>
+      <span class="area-tag">Leatherhead</span>
+      <span class="area-tag">Epsom</span>
+      <span class="area-tag">Fetcham</span>
+      <span class="area-tag">Bookham</span>
+      <span class="area-tag">Cobham</span>
+      <span class="area-tag">Oxshott</span>
+      <span class="area-tag">Dorking</span>
+      <span class="area-tag">Tadworth</span>
+      <span class="area-tag">Banstead</span>
+    </div>
+  </div>
+  <div class="area-visual">
+    <div class="area-icon">🗺️</div>
+    <div class="area-visual-text">Ashtead & Surrey</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div>
+    <p class="section-eyebrow">Get in Touch</p>
+    <h2 class="section-heading">Book a Job or<br>Get a Free Quote</h2>
+    <p class="section-sub">Call Javid directly for the fastest response, or fill in the form and we'll get back to you promptly.</p>
+    <div class="contact-items">
+      <div class="contact-item">
+        <div class="contact-icon-box">📞</div>
+        <div>
+          <p class="c-label">Phone</p>
+          <p class="c-value"><a href="tel:07894862619">07894 862619</a></p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon-box">📍</div>
+        <div>
+          <p class="c-label">Based At</p>
+          <p class="c-value">17 Caen Wood Rd, Ashtead, KT21 2JA</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon-box">🕗</div>
+        <div>
+          <p class="c-label">Hours</p>
+          <p class="c-value">Mon–Sat: 8am – 6pm<br>Emergency cover 24/6</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-form">
+    <h3 class="form-title">Request a Quote</h3>
+    <div class="form-group">
+      <label>Your Name</label>
+      <input type="text" placeholder="e.g. John Smith">
+    </div>
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="tel" placeholder="e.g. 07700 900000">
+    </div>
+    <div class="form-group">
+      <label>Type of Job</label>
+      <select>
+        <option value="">Select a service...</option>
+        <option>General Plumbing</option>
+        <option>Boiler Repair / Service</option>
+        <option>Central Heating</option>
+        <option>Bathroom Plumbing</option>
+        <option>Emergency Call-Out</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Tell Us More</label>
+      <textarea placeholder="Describe the job or issue..."></textarea>
+    </div>
+    <button class="btn-submit">Send Request</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">JK <span>Plumber & Heating</span></div>
+  <p class="footer-copy">© 2025 JK Plumber & Heating · Ashtead, Surrey · 07894 862619</p>
+</footer>
+
+</body>
+</html>
